@@ -133,6 +133,20 @@ not eyeballed, so it stays correct if the type ever changes.
 The TTFs are not vendored; fetch them from Google Fonts. The outlined SVGs
 are the deliverable, so this is only needed if the type or tracking changes.
 
+## Installing it
+
+Every asset here is built and none of it is wired up. [`OBS-SETUP.md`](OBS-SETUP.md)
+is the build order for the streaming rig — scene list, exact source
+coordinates, the stinger transition point, and the bench for auditioning
+sound cues over real gameplay.
+
+## Sound
+
+[`sound/IDENTITY.md`](sound/IDENTITY.md) decides what the channel sounds like.
+[`SOUNDS-TODO.md`](SOUNDS-TODO.md) is the cue list. No audio has been accepted
+yet; the first pass was rejected and the identity document is the result.
+
 ## Still open
-- Mascot bust crop, emote set, alpha overlay plate
 - Body typeface to pair with Chakra Petch for panels and captions
+- TikTok safe zones unverified on a real device (`vertical/safe-zone-guide.png`)
+- Eleven event cues and three scene beds

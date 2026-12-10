@@ -1,13 +1,18 @@
-# Sound pass — do this where you can hear it
+# Sound pass — the cue list
 
-Everything visual is done, animation included; these eleven cues are the only
-thing between the alerts/transitions and production ready. ElevenLabs generates them:
-node type `sfx`, model `eleven_text_to_sound_v3`.
+> **Superseded in part.** The design rule that used to sit here was two
+> sentences, and it was not enough to reject a bad take on a reason. It has
+> been replaced by [`sound/IDENTITY.md`](sound/IDENTITY.md) — read that first.
+> The prompts below are a starting point, not a specification.
+>
+> Cues are judged at the OBS desk, not in a browser tab. The bench that makes
+> that possible is [`OBS-SETUP.md`](OBS-SETUP.md) §7.
+>
+> The first pass generated these from the old brief and the takes were
+> rejected. That is the reason the identity document now exists.
 
-## Design rule
-The brand is a forge inside a lab. Sounds should come from **metal, fire and
-glass**, not from generic UI chimes. One shared sonic family: a hammer strike
-is the signature, and the bigger the event, the bigger the strike.
+The eleven cues, their timings and their platform mapping still stand as
+written below.
 
 ## Alerts
 
