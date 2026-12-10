@@ -18,6 +18,21 @@ Run from `brand/`: `node tools/<name>.js` or `python3 tools/<name>.py`.
 | `bitbadges.py` | `bitbadges/` — a flask that fills with red as the tier rises |
 | `pngsqueeze.py` | shrinks flat-art PNGs to a 255-colour palette, keeping alpha |
 
+## Sound
+
+| Tool | Does |
+|---|---|
+| `sfxfit.py` | fits a generated sound effect to the animation: strike to 450ms, length, level |
+
+ElevenLabs generates raw material, not cues. Across the first 12 takes the
+strike onset landed anywhere from 0 to 245ms, clips ran to 6s against a 2.5s
+cap, and peaks varied by 10.5dB. None of that is promptable away, so
+`sfxfit.py` imposes it after the fact and `--measure` proves it did.
+
+It writes WAV, not MP3: MP3 encoder delay shifts playback by roughly 26ms
+depending on the decoder, which would undo the alignment the tool exists to
+guarantee.
+
 ## Composition
 
 | Tool | Builds |
